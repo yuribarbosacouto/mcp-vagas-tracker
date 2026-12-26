@@ -1,0 +1,1 @@
+{"description":"Servidor MCP (Model Context Protocol) em Node.js para acompanhar candidaturas a vagas, sem dependências externas.","engines":{"node":">=18"},"license":"MIT","main":"src/server.js","name":"mcp-vagas-tracker","scripts":{"start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
